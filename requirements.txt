@@ -1,0 +1,10 @@
+﻿ipykernel==7.4.0
+jupyter==1.1.1
+lightkurve==2.6.0
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==2.3.3
+scikit-learn==1.10.0
+torch==2.15.0
+torchvision==0.29.2
+tqdm==4.70.1
