@@ -1,0 +1,5 @@
+Space_ML_Project_Guides.pdf
+data/
+.venv/
+__pycache__
+.ipynb_checkpoints
